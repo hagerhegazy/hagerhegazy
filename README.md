@@ -56,6 +56,7 @@
 <details>
 <summary><b>🤖 Agents, RAG & Automation</b></summary>
 <br>
+  
 - [**ArabicMed-AI**](https://github.com/hagerhegazy/ArabicMed-AI) – a grounded Arabic medical Q&A assistant over WHO fact-sheets that cites its sources and refuses when the corpus can't answer
 - [**AI LinkedIn Post Generator**](https://github.com/hagerhegazy/ai-linkedin-post-generator) – generates LinkedIn posts with LLMs
 - [**NearMe**](https://github.com/hagerhegazy/NearMe-n8n-AI-Powered-Place-Finder) – natural-language local place finder using an LLM and the Google Places API, orchestrated with n8n
