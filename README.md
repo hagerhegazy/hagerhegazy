@@ -26,8 +26,6 @@
 **ML / DL / Vision**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![PyTorch](https://github.com/hagerhegazy/Pet-Segmentation-with-U-Net)
-![PyTorch](https://github.com/hagerhegazy/Object-Detection-with-YOLOv8-image-and-video)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
@@ -56,9 +54,9 @@
 ## 🗂️ More Work
 
 <details>
-<summary><b>🤖 Agents, LLMs & Automation</b></summary>
+<summary><b>🤖 Agents, RAG & Automation</b></summary>
 <br>
-
+- [**ArabicMed-AI**](https://github.com/hagerhegazy/ArabicMed-AI) – a grounded Arabic medical Q&A assistant over WHO fact-sheets that cites its sources and refuses when the corpus can't answer
 - [**AI LinkedIn Post Generator**](https://github.com/hagerhegazy/ai-linkedin-post-generator) – generates LinkedIn posts with LLMs
 - [**NearMe**](https://github.com/hagerhegazy/NearMe-n8n-AI-Powered-Place-Finder) – natural-language local place finder using an LLM and the Google Places API, orchestrated with n8n
 - [**Persona**](https://github.com/hagerhegazy/Hager-persona-qlora) – a chatbot fine-tuned with QLoRA on my own data
@@ -82,7 +80,8 @@
 
 - [**X-ray COVID Classifier**](https://github.com/hagerhegazy/xray-covid-classifier) – deep learning classifier for COVID detection from chest X-rays
 - [**Diffusion-YOLO-CLIP**](https://github.com/hagerhegazy/Diffusion-Yolo-Clip) – generates an image with Stable Diffusion, then checks the result with YOLO and CLIP
-
+- [**U-Net Pet Segmentation**](https://github.com/hagerhegazy/Pet-Segmentation-with-U-Net) – U-Net in PyTorch that segments cats and dogs from their background
+- [**YOLOv8 Object Detection**](https://github.com/hagerhegazy/Object-Detection-with-YOLOv8-image-and-video) – real-time object detection on images and video with YOLOv8
 </details>
 
 ---
